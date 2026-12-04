@@ -1,3 +1,4 @@
+# Writes the confirmed entry text to /output/entry.txt
 import os
 
 ENTRY = """One Pan, One Perfect Omelette (1 serving)
